@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sunrise">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyanka S — Electronics, Systems &amp; Software</title>
+  <meta name="description" content="Personal portfolio of Priyanka S — B.E. ECE (CIT) and B.S. Data Science (IIT Madras) student working across hardware verification, networking, and full-stack software." />
+
+  <!-- Google Fonts: Poppins (headings) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       STICKY TOP NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-wrap" aria-label="Primary navigation">
+      <a href="#hero" class="brand">
+        <span class="brand-sun" aria-hidden="true"></span>
+        <span class="brand-name">Priyanka S</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch between Sunrise and Dusk theme" title="Toggle Dusk Mode">
+          <span class="toggle-icon" aria-hidden="true">◐</span>
+          <span class="toggle-label">Dusk</span>
+        </button>
+
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         1. HERO SECTION (Sunrise Horizon Motif)
+    ═══════════════════════════════════════════ -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <p class="hero-tagline reveal">JUST GETTING STARTED</p>
+
+        <h1 class="hero-title reveal">
+          Hi, I’m Priyanka S.
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          An engineering undergraduate pursuing <strong>Electronics &amp; Communication</strong> and
+          <strong>Data Science</strong> — focused on building, testing, and troubleshooting systems.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn btn-primary">Explore Work</a>
+          <a href="assets/Priyanka_S_Resume.pdf" class="btn btn-outline" id="download-cv-btn" download>
+            Download CV
+          </a>
+        </div>
+      </div>
+
+      <!-- Half-Sun & Moving Concentric Signal Waves on the Horizon -->
+      <div class="horizon-stage" aria-hidden="true">
+        <svg class="sunrise-svg" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax slice">
+          <defs>
+            <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#FFB066" />
+              <stop offset="100%" stop-color="#FF6F5E" />
+            </linearGradient>
+            <radialGradient id="sunHalo" cx="50%" cy="100%" r="50%">
+              <stop offset="0%" stop-color="#FFB066" stop-opacity="0.28" />
+              <stop offset="100%" stop-color="#FF7A59" stop-opacity="0" />
+            </radialGradient>
+            <clipPath id="aboveHorizon">
+              <rect x="0" y="0" width="1200" height="290" />
+            </clipPath>
+          </defs>
+
+          <!-- Soft warm glow behind the half-sun -->
+          <circle cx="600" cy="290" r="220" fill="url(#sunHalo)" clip-path="url(#aboveHorizon)" />
+
+          <!-- 8 Moving Concentric Waves expanding outward from the half-sun -->
+          <g clip-path="url(#aboveHorizon)" fill="none" stroke="#FF7A59" stroke-width="1.3">
+            <g transform="translate(600, 290)">
+              <circle class="wave-ring w1" cx="0" cy="0" r="68" vector-effect="non-scaling-stroke" />
+              <circle class="wave-ring w2" cx="0" cy="0" r="68" vector-effect="non-scaling-stroke" />
+              <circle class="wave-ring w3" cx="0" cy="0" r="68" vector-effect="non-scaling-stroke" />
+              <circle class="wave-ring w4" cx="0" cy="0" r="68" vector-effect="non-scaling-stroke" />
+              <circle class="wave-ring w5" cx="0" cy="0" r="68" vector-effect="non-scaling-stroke" />
+              <circle class="wave-ring w6" cx="0" cy="0" r="68" vector-effect="non-scaling-stroke" />
+              <circle class="wave-ring w7" cx="0" cy="0" r="68" vector-effect="non-scaling-stroke" />
+              <circle class="wave-ring w8" cx="0" cy="0" r="68" vector-effect="non-scaling-stroke" />
+            </g>
+          </g>
+
+          <!-- Half-Sun sitting directly on the horizon line -->
+          <path d="M 532 290 A 68 68 0 0 1 668 290 Z" fill="url(#sunGrad)" />
+
+          <!-- Horizon Line -->
+          <line x1="0" y1="290" x2="1200" y2="290" stroke="#FF7A59" stroke-opacity="0.48" stroke-width="1.4" />
+
+          <!-- Soft light reflection dashes below the horizon -->
+          <g stroke="#FF7A59" stroke-linecap="round">
+            <line class="reflect-dash" x1="556" y1="305" x2="644" y2="305" stroke-opacity="0.42" stroke-width="1.5" />
+            <line class="reflect-dash" x1="572" y1="318" x2="628" y2="318" stroke-opacity="0.30" stroke-width="1.3" />
+            <line class="reflect-dash" x1="585" y1="331" x2="615" y2="331" stroke-opacity="0.20" stroke-width="1.2" />
+            <line class="reflect-dash" x1="594" y1="344" x2="606" y2="344" stroke-opacity="0.12" stroke-width="1.1" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         2. ABOUT SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">ABOUT</span>
+          <h2 class="section-title">Building, testing and troubleshooting systems.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I am pursuing a <strong>B.E. in Electronics and Communication Engineering</strong> at
+              Chennai Institute of Technology (CGPA: 9.20), along with a <strong>B.S. in Data Science
+              and Applications</strong> at IIT Madras. I enjoy understanding how systems work and
+              finding out why they fail.
+            </p>
+            <p>
+              My work includes SystemVerilog verification, fault diagnosis in railway electronic systems,
+              networking fundamentals (CCNA 1), Linux, and building full-stack Python and machine learning
+              applications. I have also led the content team of our department magazine and a team of 5
+              for a coding event.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <article class="card pillar-card reveal">
+              <span class="pillar-eyebrow">NETWORKING &amp; SYSTEMS</span>
+              <h3>Systems, Verification &amp; Troubleshooting</h3>
+              <p>
+                Computer Networks (CCNA 1), Linux, Operating Systems, SystemVerilog verification in
+                Cadence Xcelium, and fault diagnosis.
+              </p>
+            </article>
+
+            <article class="card pillar-card reveal">
+              <span class="pillar-eyebrow">SOFTWARE &amp; DATA</span>
+              <h3>Backend APIs &amp; Applied ML</h3>
+              <p>
+                Python, Flask REST APIs, SQL databases (MySQL, SQLite), and Scikit-learn classification
+                models.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizon Section Divider -->
+    <div class="horizon-divider" aria-hidden="true">
+      <span class="hd-line"></span>
+      <span class="hd-dash d1"></span>
+      <span class="hd-dash d2"></span>
+      <span class="hd-dash d3"></span>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         3. PROJECTS SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="section section-tinted" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">SELECTED WORK</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-intro">
+            End-to-end applications combining backend architecture, caching, role-based access, and machine learning.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: MediHub -->
+          <article class="card project-card reveal">
+            <div class="project-media">
+              <img
+                src="assets/projects/medihub.png"
+                alt="MediHub Hospital Management System preview"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <span class="media-fallback" aria-hidden="true">MediHub · Preview</span>
+            </div>
+
+            <div class="project-content">
+              <span class="project-tag">Full-Stack Web</span>
+              <h3>MediHub — Role-Based Hospital Management System</h3>
+              <p>
+                Role-based hospital portal with session authentication, CRUD operations, normalized
+                relational schema, appointment scheduling, treatment documentation, and analytics dashboards
+                for administrators, doctors, and patients.
+              </p>
+
+              <div class="project-footer">
+                <ul class="chip-row">
+                  <li class="chip">Python</li>
+                  <li class="chip">Flask</li>
+                  <li class="chip">Jinja2</li>
+                  <li class="chip">SQLAlchemy</li>
+                  <li class="chip">SQLite</li>
+                  <li class="chip">Bootstrap</li>
+                </ul>
+
+                <a
+                  href="https://github.com/Priyankas-ece"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  View Code on GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: MindQuest -->
+          <article class="card project-card reveal">
+            <div class="project-media">
+              <img
+                src="assets/projects/mindquest.png"
+                alt="MindQuest Cognitive Assessment System preview"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <span class="media-fallback" aria-hidden="true">MindQuest · Preview</span>
+            </div>
+
+            <div class="project-content">
+              <span class="project-tag">AI / Machine Learning</span>
+              <h3>MindQuest — Cognitive Assessment &amp; Risk Prediction</h3>
+              <p>
+                ML-based Alzheimer’s risk assessment system using a Random Forest Classifier, analyzing
+                gameplay metrics from sequence memory and flip-tile matching challenges for automated
+                risk classification and decision support.
+              </p>
+
+              <div class="project-footer">
+                <ul class="chip-row">
+                  <li class="chip">Python</li>
+                  <li class="chip">Scikit-learn</li>
+                  <li class="chip">Pandas</li>
+                  <li class="chip">NumPy</li>
+                  <li class="chip">HTML5</li>
+                  <li class="chip">CSS3</li>
+                </ul>
+
+                <a
+                  href="https://github.com/Priyankas-ece"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  View Code on GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: TrekMate -->
+          <article class="card project-card reveal">
+            <div class="project-media">
+              <img
+                src="assets/projects/trekmate.png"
+                alt="TrekMate Trekking Management Application preview"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
+              <span class="media-fallback" aria-hidden="true">TrekMate · Preview</span>
+            </div>
+
+            <div class="project-content">
+              <span class="project-tag">Full-Stack · MAD-II</span>
+              <h3>TrekMate — Trekking Management Application</h3>
+              <p>
+                Centralized role-based platform connecting Admin, Trek Staff, and Trekkers. Built with
+                JWT authentication, route and staff assignment workflows, overbooking-safe trek bookings,
+                Redis caching, and Celery background jobs for CSV exports and monthly email reports.
+              </p>
+
+              <div class="project-footer">
+                <ul class="chip-row">
+                  <li class="chip">Flask</li>
+                  <li class="chip">Vue.js 3</li>
+                  <li class="chip">Bootstrap</li>
+                  <li class="chip">SQLAlchemy</li>
+                  <li class="chip">SQLite</li>
+                  <li class="chip">Redis</li>
+                  <li class="chip">Celery</li>
+                  <li class="chip">JWT</li>
+                  <li class="chip">Vite</li>
+                  <li class="chip">Flask-Mail</li>
+                </ul>
+
+                <a
+                  href="https://github.com/Priyankas-ece"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-link"
+                >
+                  View Code on GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizon Section Divider -->
+    <div class="horizon-divider" aria-hidden="true">
+      <span class="hd-line"></span>
+      <span class="hd-dash d1"></span>
+      <span class="hd-dash d2"></span>
+      <span class="hd-dash d3"></span>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         4. SKILLS SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">CAPABILITIES</span>
+          <h2 class="section-title">Skills &amp; Tools</h2>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="card skill-group reveal">
+            <h3>Core Concepts &amp; Systems</h3>
+            <ul class="chip-row">
+              <li class="chip">Computer Networks</li>
+              <li class="chip">Operating Systems</li>
+              <li class="chip">Linux</li>
+              <li class="chip">DBMS</li>
+              <li class="chip">Object Oriented Programming</li>
+              <li class="chip">Digital Electronics</li>
+              <li class="chip">SystemVerilog</li>
+            </ul>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>Programming &amp; Web</h3>
+            <ul class="chip-row">
+              <li class="chip">Python</li>
+              <li class="chip">Java</li>
+              <li class="chip">SQL</li>
+              <li class="chip">Flask</li>
+              <li class="chip">Vue.js 3</li>
+              <li class="chip">REST APIs</li>
+              <li class="chip">JWT</li>
+              <li class="chip">HTML &amp; CSS</li>
+              <li class="chip">Bootstrap</li>
+            </ul>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>Databases, Caching &amp; ML</h3>
+            <ul class="chip-row">
+              <li class="chip">MySQL</li>
+              <li class="chip">SQLite</li>
+              <li class="chip">SQLAlchemy</li>
+              <li class="chip">Redis</li>
+              <li class="chip">Celery</li>
+              <li class="chip">Scikit-learn</li>
+              <li class="chip">Pandas</li>
+              <li class="chip">NumPy</li>
+            </ul>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>Tools &amp; Languages</h3>
+            <ul class="chip-row">
+              <li class="chip">Git / GitHub</li>
+              <li class="chip">VS Code</li>
+              <li class="chip">Vite</li>
+              <li class="chip">Google Colab</li>
+              <li class="chip">Figma</li>
+              <li class="chip">Canva</li>
+              <li class="chip">English</li>
+              <li class="chip">Tamil</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizon Section Divider -->
+    <div class="horizon-divider" aria-hidden="true">
+      <span class="hd-line"></span>
+      <span class="hd-dash d1"></span>
+      <span class="hd-dash d2"></span>
+      <span class="hd-dash d3"></span>
+    </div>
+
+        <!-- ═══════════════════════════════════════════
+         5. EXPERIENCE & EDUCATION (Two Columns)
+    ═══════════════════════════════════════════ -->
+    <section class="section section-tinted" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">BACKGROUND</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="journey-columns">
+
+          <!-- Column 1: Experience -->
+          <div class="journey-col">
+            <h3 class="column-heading reveal">Experience</h3>
+
+            <ol class="timeline">
+              <li class="timeline-item reveal">
+                <span class="sun-dot" aria-hidden="true"></span>
+                <div class="card timeline-card">
+                  <span class="timeline-date">MAY – JUN 2025</span>
+                  <h4>Design and Verification Intern · Chennai Institute of Technology</h4>
+                  <p>
+                    Designed and simulated analog circuits using Cadence Virtuoso and developed
+                    SystemVerilog testbenches in Cadence Xcelium for functional verification and
+                    debugging workflows.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item reveal">
+                <span class="sun-dot" aria-hidden="true"></span>
+                <div class="card timeline-card">
+                  <span class="timeline-date">NOV – DEC 2024</span>
+                  <h4>Research Intern · Chennai Institute of Technology</h4>
+                  <p>
+                    Researched IoT medical systems, published a review paper, and implemented
+                    blockchain-based encryption — reducing data vulnerability by 35% while building
+                    expertise in cybersecurity, privacy management, threat analysis, and secure
+                    embedded healthcare design.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item reveal">
+                <span class="sun-dot" aria-hidden="true"></span>
+                <div class="card timeline-card">
+                  <span class="timeline-date">JUN 2024</span>
+                  <h4>Intern Trainee on Robot Line · Hwashin Automotive India Pvt. Ltd.</h4>
+                  <p>
+                    Learned about the working of industrial robots and how electronics are integrated
+                    into robotic line operations.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item reveal">
+                <span class="sun-dot" aria-hidden="true"></span>
+                <div class="card timeline-card">
+                  <span class="timeline-date">MAY 2024</span>
+                  <h4>Student Intern · Southern Railways EMU Shed</h4>
+                  <p>
+                    Diagnosed EMU electronic subsystems including power converters and control circuits,
+                    performing fault analysis, preventive maintenance, and subsystem testing while
+                    following railway maintenance standards.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Column 2: Education -->
+          <div class="journey-col">
+            <h3 class="column-heading reveal">Education</h3>
+
+            <ol class="timeline">
+              <li class="timeline-item reveal">
+                <span class="sun-dot" aria-hidden="true"></span>
+                <div class="card timeline-card">
+                  <span class="timeline-date">2024 – 2028 · PART-TIME</span>
+                  <h4>B.S. in Data Science and Applications (Diploma Level) · IIT Madras</h4>
+                  <p>
+                    Pursuing a part-time degree alongside engineering studies, building full-stack web
+                    applications, relational databases, and applied machine learning projects.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item reveal">
+                <span class="sun-dot" aria-hidden="true"></span>
+                <div class="card timeline-card">
+                  <span class="timeline-date">2023 – 2027</span>
+                  <h4>B.E. in Electronics and Communication Engineering · Chennai Institute of Technology</h4>
+                  <p>
+                    CGPA: 9.20 · Coursework across Digital Electronics, Computer Networks, Operating
+                    Systems, DBMS, and Object-Oriented Programming.
+                  </p>
+                </div>
+              </li>
+
+              <li class="timeline-item reveal">
+                <span class="sun-dot" aria-hidden="true"></span>
+                <div class="card timeline-card">
+                  <span class="timeline-date">2023 · +12</span>
+                  <h4>Shree Niketan Matriculation Higher Secondary School</h4>
+                  <p>
+                    Completed Higher Secondary (+12) with 97.33%.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizon Section Divider -->
+    <div class="horizon-divider" aria-hidden="true">
+      <span class="hd-line"></span>
+      <span class="hd-dash d1"></span>
+      <span class="hd-dash d2"></span>
+      <span class="hd-dash d3"></span>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         6. ACHIEVEMENTS, LEADERSHIP & CERTIFICATIONS
+    ═══════════════════════════════════════════ -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">MILESTONES &amp; LEADERSHIP</span>
+          <h2 class="section-title">Achievements &amp; Responsibilities</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="card achievement-card reveal">
+            <span class="ach-badge">FINALIST</span>
+            <h3>Ultimate Manager · Pragyan’25</h3>
+            <p>NIT Tiruchirappalli — recognized for management, strategy, and problem solving.</p>
+          </article>
+
+          <article class="card achievement-card reveal">
+            <span class="ach-badge">FINALIST</span>
+            <h3>Pinch-on-Pinch Paper Presentation</h3>
+            <p>IIITDM — presented technical research clearly under competitive review.</p>
+          </article>
+
+          <article class="card achievement-card reveal">
+            <span class="ach-badge">TOP TEAMS</span>
+            <h3>IEEE Circuit Avishkar Hackathon</h3>
+            <p>Selected among top competing teams for practical circuit and hardware problem solving.</p>
+          </article>
+        </div>
+
+        <div class="responsibility-grid">
+          <article class="card achievement-card reveal">
+            <span class="ach-badge">POSITION OF RESPONSIBILITY</span>
+            <h3>Content Team Head · Department Monthly Magazine</h3>
+            <p>
+              Led the content team, coordinating technical and non-technical articles and ensuring
+              timely publication of every issue.
+            </p>
+          </article>
+
+          <article class="card achievement-card reveal">
+            <span class="ach-badge">POSITION OF RESPONSIBILITY</span>
+            <h3>Team Lead · Department Symposium Coding Event</h3>
+            <p>
+              Led a 5-member team to organize the symposium coding event, managing problem statements,
+              registrations, and execution for 100+ participants.
+            </p>
+          </article>
+        </div>
+
+        <div class="certs-band card reveal">
+          <span class="section-label">CERTIFICATIONS</span>
+          <ul class="chip-row">
+            <li class="chip">CCNA 1: Introduction to Networks — Cisco Networking Academy</li>
+            <li class="chip">CCNA 2 — Cisco Networking Academy</li>
+            <li class="chip">CCNA 3 — Cisco Networking Academy</li>
+            <li class="chip">Python Essentials 1 — Cisco Networking Academy</li>
+            <li class="chip">Python Essentials 2 — Cisco Networking Academy</li>
+            <li class="chip">Foundational Level in Programming and Data Science — IIT Madras</li>
+            <li class="chip">Introduction to Industry 4.0 &amp; Industrial IoT — NPTEL</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         7. CONTACT SECTION (Form + Links)
+    ═══════════════════════════════════════════ -->
+    <section class="section section-sand" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-info reveal">
+          <span class="section-label">GET IN TOUCH</span>
+          <h2 class="section-title">Let’s connect.</h2>
+          <p class="contact-copy">
+            Have a question or want to collaborate? Send a message directly using the form,
+            or reach me through any of the links below.
+          </p>
+
+          <div class="email-copy-row">
+            <span class="email-text" id="email-text">priyankasenthil027@gmail.com</span>
+            <button type="button" class="copy-btn" id="copy-email-btn">Copy Email</button>
+          </div>
+
+          <div class="contact-actions">
+            <a href="https://www.linkedin.com/in/priyankas01" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              LinkedIn
+            </a>
+            <a href="https://github.com/Priyankas-ece" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              GitHub
+            </a>
+            <a href="assets/Priyanka_S_Resume.pdf" class="btn btn-outline" download>
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <!-- Working Contact Form via Web3Forms -->
+        <form
+          class="card contact-form reveal"
+          id="contact-form"
+          action="https://api.web3forms.com/submit"
+          method="POST"
+        >
+          <input type="hidden" name="access_key" id="web3forms-key" value="c1f8f4af-57f2-4a1c-bdf2-f922e1d8a1c2" />
+          <input type="hidden" name="subject" value="New Portfolio Message for Priyanka S" />
+          <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" />
+
+          <div class="form-group">
+            <label for="c-name">Your Name</label>
+            <input type="text" id="c-name" name="name" placeholder="Your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="c-email">Your Email</label>
+            <input type="email" id="c-email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+            Send Message
+          </button>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Priyanka S · Electronics, Systems &amp; Software</p>
+      <a href="#hero" class="footer-top">Back to horizon ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
